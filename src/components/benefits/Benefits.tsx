@@ -4,38 +4,38 @@ import { Sparkles, Clock, TrendingUp, BookOpen, Heart, DollarSign } from 'lucide
 const benefits = [
   {
     icon: BookOpen,
-    title: 'Mais de 100 Moldes Exclusivos',
-    description: 'Coleção completa de amigurumis temáticos de plantas e floresta com instruções detalhadas',
+    title: '100\'den Fazla Özel Model',
+    description: 'Ayrıntılı talimatlar içeren bitki ve orman temalı amigurumilerin tam koleksiyonu',
     image: 'https://i.postimg.cc/qvK0jwG6/amigurumi-perfeito-504015105_18054338360593173_3190097520732841079_n-300x300.webp'
   },
   {
     icon: Clock,
-    title: 'Acesso Imediato e Vitalício',
-    description: 'Receba tudo no seu e-mail em segundos e tenha acesso para sempre, sem mensalidades',
+    title: 'Anında ve Ömür Boyu Erişim',
+    description: 'Her şeyi saniyeler içinde e-postanıza alın ve aylık ücret ödemeden sonsuza dek erişin',
     image: 'https://i.postimg.cc/hGqnwmC8/d05a8c76-5375-49de-8639-9a6c0b72464b-1-300x300.webp'
   },
   {
     icon: Sparkles,
-    title: 'Passo a Passo Ilustrado',
-    description: 'Cada molde vem com fotos e explicações claras, perfeito para iniciantes e avançadas',
+    title: 'Resimli Adım Adım Anlatım',
+    description: 'Her model fotoğraflar ve net açıklamalarla gelir, yeni başlayanlar ve ileri düzeydekiler için mükemmeldir',
     image: 'https://i.postimg.cc/rpLTb4hn/df2ad2fb-4c8e-4e58-a35b-336f4f72791e-300x300.webp'
   },
   {
     icon: DollarSign,
-    title: 'Gere Renda Extra',
-    description: 'Venda suas peças prontas ou aceite encomendas personalizadas e lucre com seu talento',
+    title: 'Ek Gelir Elde Edin',
+    description: 'Hazır parçalarınızı satın veya kişiye özel siparişler alarak yeteneğinizden kazanç sağlayın',
     image: 'https://i.postimg.cc/htmgps08/c66e2a9e-fb50-435d-b8e4-c30f6466b748-300x300.webp'
   },
   {
     icon: TrendingUp,
-    title: 'Tendência em Alta',
-    description: 'Amigurumis de plantas são sucesso nas redes sociais e vendem muito bem online',
+    title: 'Yükselen Trend',
+    description: 'Bitki amigurumileri sosyal medyada büyük başarı yakalıyor ve online ortamda çok iyi satılıyor',
     image: 'https://i.postimg.cc/9Q9VJbBC/2-5-1024x1024.webp'
   },
   {
     icon: Heart,
-    title: 'Suporte e Comunidade',
-    description: 'Entre para grupo exclusivo de artesãs e receba dicas, inspirações e ajuda sempre que precisar',
+    title: 'Destek ve Topluluk',
+    description: 'Özel zanaatkar grubuna katılın ve ihtiyacınız olduğunda ipuçları, ilham ve yardım alın',
     image: 'https://i.postimg.cc/3xG7n1Zh/4-8-1024x1024.webp'
   }
 ];
@@ -46,10 +46,10 @@ function Benefits() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4">
-            Por que a “Apostila Amigurumi Plantas & Floresta” <span className="text-rose-600">é tudo que você precisa?</span>
+            Neden “Amigurumi Bitki & Orman Rehberi” <span className="text-rose-600">ihtiyacınız olan tek şey?</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Tudo que você precisa para dominar a arte do amigurumi e transformar seu hobby em negócio
+            Amigurumi sanatında ustalaşmak ve hobinizi bir işe dönüştürmek için ihtiyacınız olan her şey
           </p>
         </div>
 

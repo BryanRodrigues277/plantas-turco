@@ -25,18 +25,18 @@ function Offer() {
 
             <div className="text-center mb-6">
               <span className="inline-block bg-green-100 text-green-700 text-sm font-bold px-4 py-2 rounded-full mb-4 animate-pulse">
-                🔥 OFERTA LIMITADA
+                🔥 SINIRLI TEKLİF
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-green-600 mb-2">
-                Somente hoje
+                Sadece bugün
               </h2>
             </div>
 
             <div className="mb-8">
               <div className="relative w-full max-w-[280px] mx-auto rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://i.postimg.cc/rpLTb4hx/Capas-4-2-1-736x1024.webp"
-                  alt="Apostila Amigurumi Plantas & Floresta"
+                  src="https://image2url.com/r2/default/images/1772813600393-a7d99dcd-d550-415b-a0bf-bd0335346fa1.png"
+                  alt="Amigurumi Bitki & Orman Rehberi"
                   loading="lazy"
                   className="w-full h-auto"
                   width="280"
@@ -48,27 +48,30 @@ function Offer() {
             <div className="text-center mb-6">
               <div className="flex items-center justify-center gap-2 mb-2">
                 <span className="text-lg text-gray-500 line-through font-medium">
-                  De $19,90
+                  $97,00 yerine
                 </span>
                 <span className="bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
-                  por apenas
+                  sadece
                 </span>
               </div>
 
               <div className="mb-3">
                 <span className="text-7xl sm:text-8xl font-black text-green-600 tracking-tight leading-none block">
-                  $9,90
+                  $14,00
+                </span>
+                <span className="text-xs text-gray-400 mt-1 block uppercase tracking-wider">
+                  Vergiler dahil
                 </span>
               </div>
 
               <p className="text-gray-700 text-lg font-semibold">
-                Valor em <span className="text-green-600 font-bold">dólar</span>, clique no botão abaixo para ver o valor na sua moeda local
+                Değer <span className="text-green-600 font-bold">dolar</span> cinsindendir, yerel para biriminizdeki değeri görmek için aşağıdaki butona tıklayın
               </p>
             </div>
 
             <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 mb-6 border border-green-200">
               <p className="text-center text-sm font-bold text-green-800 mb-4">
-                Receitas exclusivas:
+                Özel tarifler:
               </p>
               <ul className="space-y-3">
                 <li className="flex items-start gap-3">
@@ -76,7 +79,7 @@ function Offer() {
                     <Check className="w-4 h-4 text-white" strokeWidth={3} />
                   </div>
                   <span className="text-gray-800 font-semibold text-base leading-relaxed">
-                    Mais de 100 receitas de Plantas e Flores decorativas
+                    100\'den fazla dekoratif Bitki ve Çiçek tarifi
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -84,7 +87,7 @@ function Offer() {
                     <Check className="w-4 h-4 text-white" strokeWidth={3} />
                   </div>
                   <span className="text-gray-800 font-semibold text-base leading-relaxed">
-                    Passo a passo Em português
+                    Türkçe adım adım anlatım
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -92,7 +95,7 @@ function Offer() {
                     <Check className="w-4 h-4 text-white" strokeWidth={3} />
                   </div>
                   <span className="text-gray-800 font-semibold text-base leading-relaxed">
-                    Pagamento Único Acesso Vitalício
+                    Tek Ödeme Ömür Boyu Erişim
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -100,7 +103,7 @@ function Offer() {
                     <Check className="w-4 h-4 text-white" strokeWidth={3} />
                   </div>
                   <span className="text-gray-800 font-semibold text-base leading-relaxed">
-                    Atualizações Semanais
+                    Haftalık Güncellemeler
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -108,7 +111,7 @@ function Offer() {
                     <Check className="w-4 h-4 text-white" strokeWidth={3} />
                   </div>
                   <span className="text-gray-800 font-semibold text-base leading-relaxed">
-                    Mini-eBook Alimentos e Frutas Amigurumi
+                    Mini e-Kitap: Amigurumi Yiyecekler ve Meyveler
                   </span>
                 </li>
               </ul>
@@ -117,7 +120,7 @@ function Offer() {
             <div className="mb-6">
               <div className="bg-amber-50 border-2 border-amber-400 rounded-xl p-4">
                 <p className="text-center text-base font-bold text-amber-900">
-                  ⚠️ Vagas limitadas para garantir um acompanhamento personalizado
+                  ⚠️ Kişiselleştirilmiş takip sağlamak için sınırlı kontenjan
                 </p>
               </div>
             </div>
@@ -127,7 +130,7 @@ function Offer() {
               className="checkout w-full bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full text-xl font-bold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 mb-4"
             >
               <span className="text-2xl">✅</span>
-              QUERO MINHAS PLANTAS AMIGURUMI AGORA!
+              AMİGURUMİ BİTKİLERİMİ ŞİMDİ İSTİYORUM!
             </a>
 
             <div className="flex items-center justify-center gap-3 mb-4">
@@ -135,14 +138,14 @@ function Offer() {
                 <img src="https://cdn-icons-png.flaticon.com/512/349/349221.png" alt="Visa" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
                 <img src="https://cdn-icons-png.flaticon.com/512/349/349228.png" alt="Mastercard" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
                 <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Elo" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
-                <img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Mastercard Cartões" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
+                <img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Mastercard" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
                 <img src="https://i.postimg.cc/fTCRCg1b/2560px-Logo-pix-powered-by-Banco-Central-Brazil-2020-svg-1.png" alt="Pix" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
                 <img src="https://cdn-icons-png.flaticon.com/512/196/196578.png" alt="Boleto" className="h-8 opacity-80" loading="lazy" width="32" height="32" />
               </div>
             </div>
 
             <p className="text-center text-sm text-gray-600 font-medium">
-              🔒 Pagamento 100% seguro • Acesso imediato
+              🔒 %100 güvenli ödeme • Anında erişim
             </p>
           </div>
         </div>

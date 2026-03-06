@@ -11,8 +11,8 @@ export default function Security() {
                 <Monitor className="w-16 h-16 text-pink-500" />
               </div>
               <p className="text-gray-800 text-lg leading-relaxed">
-                A plataforma de pagamento é{' '}
-                <strong className="text-gray-900">certificada e aprovada.</strong>
+                Ödeme platformu{' '}
+                <strong className="text-gray-900">sertifikalı ve onaylıdır.</strong>
               </p>
             </div>
 
@@ -21,8 +21,8 @@ export default function Security() {
                 <Lock className="w-16 h-16 text-pink-500" />
               </div>
               <p className="text-gray-800 text-lg leading-relaxed">
-                Seus dados financeiros permanecerão{' '}
-                <strong className="text-gray-900">totalmente secretos e protegidos.</strong>
+                Finansal verileriniz{' '}
+                <strong className="text-gray-900">tamamen gizli ve koruma altında kalacaktır.</strong>
               </p>
             </div>
 
@@ -31,7 +31,7 @@ export default function Security() {
                 <Mail className="w-16 h-16 text-pink-500" />
               </div>
               <p className="text-gray-800 text-lg leading-relaxed">
-                Seu acesso será <strong className="text-gray-900">entregue no por Email e Whatspp.</strong>
+                Erişim bilgileriniz <strong className="text-gray-900">E-posta ve Whatsapp üzerinden teslim edilecektir.</strong>
               </p>
             </div>
           </div>

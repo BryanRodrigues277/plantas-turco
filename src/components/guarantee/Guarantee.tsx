@@ -10,7 +10,7 @@ export default function Guarantee() {
               <div className="mb-6">
                 <img
                   src="https://i.postimg.cc/1zZSTFWj/selo-de-garantia-7-dias-1.webp"
-                  alt="Garantia 7 dias"
+                  alt="7 gün garanti"
                   loading="lazy"
                   width="500"
                   height="500"
@@ -20,15 +20,15 @@ export default function Guarantee() {
 
               <div className="space-y-4">
                 <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
-                  Garantia de 100% de Satisfação ou Reembolso Total!
+                  %100 Memnuniyet Garantisi veya Tam İade!
                 </h2>
 
                 <p className="text-xl text-gray-700 leading-relaxed">
-                  Teste por <strong className="text-green-600">7 dias</strong>: se não gostar, seu dinheiro de volta.
+                  <strong className="text-green-600">7 gün</strong> boyunca deneyin: beğenmezseniz paranız iade.
                 </p>
 
                 <p className="text-xl text-gray-700 font-semibold">
-                  Simples, rápido e sem perguntas.
+                  Basit, hızlı ve soru sormadan.
                 </p>
               </div>
             </div>

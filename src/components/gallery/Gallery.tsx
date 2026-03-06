@@ -36,12 +36,12 @@ function Gallery() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Veja as Receitas que você irá receber!
+            Alacağınız Tarifleri Görün!
           </h2>
         </div>
 
         <div className="max-w-4xl mx-auto">
-          {/* Desktop: Grid 3x3 com slider horizontal */}
+          {/* Masaüstü: Yatay kaydırıcılı 3x3 ızgara */}
           <div className="hidden md:block">
             <div className="relative">
               <div className="overflow-hidden">
@@ -77,7 +77,7 @@ function Gallery() {
               <button
                 onClick={goToPrev}
                 className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all z-10"
-                aria-label="Anterior"
+                aria-label="Geri"
               >
                 <ChevronLeft className="w-6 h-6 text-gray-800" />
               </button>
@@ -85,14 +85,14 @@ function Gallery() {
               <button
                 onClick={goToNext}
                 className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white p-3 rounded-full shadow-lg transition-all z-10"
-                aria-label="Próximo"
+                aria-label="İleri"
               >
                 <ChevronRight className="w-6 h-6 text-gray-800" />
               </button>
             </div>
           </div>
 
-          {/* Mobile: Uma embaixo da outra */}
+          {/* Mobil: Üst üste */}
           <div className="md:hidden space-y-4">
             {galleryImages.map((src, idx) => (
               <div

@@ -20,7 +20,7 @@ function Hero() {
               <div className="mb-8">
                 <img
                   src="https://i.postimg.cc/cLz9jrW9/Design.webp"
-                  alt="Apostila Amigurumi Plantas & Floresta"
+                  alt="Amigurumi Bitki & Orman Rehberi"
                   fetchPriority="high"
                   loading="eager"
                   decoding="async"
@@ -31,17 +31,17 @@ function Hero() {
               </div>
 
               <h1 className="text-3xl md:text-5xl font-bold mb-4 leading-tight">
-                <span className="text-green-600 font-extrabold">Apostila Amigurumi<br />
-                  Plantas & Floresta - +100<br />
-                  Modelos Exclusivos</span>
+                <span className="text-green-600 font-extrabold">Amigurumi Rehberi<br />
+                  Bitkiler & Orman - +100<br />
+                  Özel Model</span>
               </h1>
 
               <p className="text-lg md:text-xl font-bold text-gray-700 mb-6 max-w-2xl mx-auto">
-                Transforme sua casa em um jardim encantador com amigurumis de plantas que nunca murcham!
+                Hiç solmayan amigurumi bitkilerle evinizi büyülü bir bahçeye dönüştürün!
               </p>
 
               <p className="text-gray-700 mb-8 max-w-xl mx-auto font-medium">
-                +100 modelos exclusivos de amigurumi com passo a passo detalhado.
+                Ayrıntılı adım adım anlatımlı +100 özel amigurumi modeli.
               </p>
 
               <a
@@ -50,11 +50,11 @@ function Hero() {
                 className="bg-green-600 hover:bg-green-700 text-white px-6 md:px-10 py-4 md:py-5 rounded-full text-base md:text-xl font-bold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 inline-flex items-center justify-center gap-2 mb-4 max-w-full"
               >
                 <span className="text-xl md:text-2xl">✅</span>
-                <span className="text-center leading-tight">QUERO MINHAS PLANTAS AMIGURUMI AGORA!</span>
+                <span className="text-center leading-tight">AMİGURUMİ BİTKİLERİMİ ŞİMDİ İSTİYORUM!</span>
               </a>
 
               <p className="text-base text-gray-700 max-w-2xl mx-auto font-medium">
-                Descubra o segredo para encher sua casa de vida, cor e sofisticação com plantas e elementos de floresta em crochê!
+                Evinizi yaşam, renk ve sofistike bir hava ile doldurmanın sırrını, tığ işi bitkiler ve orman öğeleriyle keşfedin!
               </p>
             </div>
           </div>

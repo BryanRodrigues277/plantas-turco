@@ -3,28 +3,28 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    question: 'A apostila é indicada para iniciantes no crochê?',
-    answer: 'Sim! A apostila foi desenvolvida pensando tanto em iniciantes quanto em quem já tem experiência. Cada receita vem com passo a passo ilustrado e explicações detalhadas, facilitando o aprendizado desde o básico até modelos mais elaborados.'
+    question: 'Rehber tığ işine yeni başlayanlar için uygun mu?',
+    answer: 'Evet! Rehber hem yeni başlayanlar hem de deneyimli olanlar düşünülerek hazırlandı. Her tarif resimli adım adım anlatım ve ayrıntılı açıklamalarla birlikte gelir, bu da temelden en karmaşık modellere kadar öğrenmeyi kolaylaştırır.'
   },
   {
-    question: 'Quantos modelos de pantufas e sapatinhos estão incluídos?',
-    answer: 'A apostila foca em amigurumis de plantas e elementos da floresta, com mais de 100 modelos exclusivos. São diversas opções de cactos, suculentas, flores, cogumelos e outros elementos decorativos que você pode criar.'
+    question: 'Kaç tane model dahil edilmiştir?',
+    answer: 'Rehberimiz, 100\'den fazla özel modelle bitki ve orman öğelerinin amigurumilerine odaklanmaktadır. Oluşturabileceğiniz çeşitli kaktüsler, sukulentler, çiçekler, mantarlar ve diğer dekoratif öğeler için pek çok seçenek bulunmaktadır.'
   },
   {
-    question: 'Existe algum suporte para tirar dúvidas?',
-    answer: 'Sim! Você terá acesso a suporte dedicado para tirar suas dúvidas sobre as receitas e técnicas. Nossa equipe está pronta para ajudar você em cada etapa do seu aprendizado.'
+    question: 'Soru sormak için herhangi bir destek var mı?',
+    answer: 'Evet! Tarifler ve teknikler hakkındaki sorularınızı sormak için özel desteğe erişiminiz olacak. Ekibimiz, öğreniminizin her aşamasında size yardımcı olmaya hazırdır.'
   },
   {
-    question: 'É seguro comprar neste site?',
-    answer: 'Absolutamente! Utilizamos o Mercado Pago, uma plataforma de pagamento segura e certificada, com proteção de dados e criptografia. Além disso, oferecemos garantia de 7 dias para você experimentar sem riscos.'
+    question: 'Bu siteden alışveriş yapmak güvenli mi?',
+    answer: 'Kesinlikle! Veri koruması ve şifreleme ile güvenli ve onaylı bir ödeme platformu kullanıyoruz. Ayrıca, risksiz bir şekilde denemeniz için 7 günlük garanti sunuyoruz.'
   },
   {
-    question: 'O acesso é vitalício?',
-    answer: 'Sim! Após a compra, você recebe acesso vitalício à apostila. Pode baixar, salvar e consultar quantas vezes quiser, sem prazo de validade ou taxas adicionais.'
+    question: 'Erişim ömür boyu mu?',
+    answer: 'Evet! Satın aldıktan sonra rehbere ömür boyu erişiminiz olur. İstediğiniz kadar indirebilir, kaydedebilir ve başvurabilirsiniz; son kullanma tarihi veya ek ücret yoktur.'
   },
   {
-    question: 'Por que custa tão pouco? Isso é real?',
-    answer: 'Sim, é real! Nosso objetivo é tornar o conhecimento acessível para o maior número de pessoas. Por ser um produto digital, não temos custos de impressão ou envio, o que nos permite oferecer um preço justo e acessível para todas as artesãs.'
+    question: 'Neden bu kadar ucuz? Bu gerçek mi?',
+    answer: 'Evet, gerçek! Amacımız bilgiyi mümkün olduğunca çok insan için erişilebilir kılmaktır. Dijital bir ürün olduğu için baskı veya kargo maliyetimiz yok, bu da tüm zanaatkarlara adil ve uygun bir fiyat sunmamızı sağlıyor.'
   }
 ];
 
@@ -40,7 +40,7 @@ export default function FAQ() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Dúvidas Frequentes
+            Sıkça Sorulan Sorular
           </h2>
         </div>
 

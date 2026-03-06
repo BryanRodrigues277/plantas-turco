@@ -3,15 +3,15 @@ import { useState, useEffect } from 'react';
 
 const testimonials = [
   {
-    name: 'Maria das Dores',
-    image: 'https://i.postimg.cc/6QNKSZHH/Depoimentos-Chaveiros-1-790x1024.webp',
-    text: 'Os modelos são encantadores e as explicações super fáceis de seguir. Já criei um cenário maravilhoso na minha varanda!',
+    name: 'Meryem Yılmaz',
+    image: 'https://image2url.com/r2/default/images/1772813273063-581f21a8-ff38-4422-b5de-bd7baae22c7c.png',
+    text: 'Modeller büyüleyici ve açıklamaları takip etmesi çok kolay. Balkonumda şimdiden harika bir manzara oluşturdum!',
     rating: 5
   },
   {
-    name: 'Juliana Braga',
-    image: 'https://i.postimg.cc/3wHh6GLf/Depoimentos-Chaveiros-790x1024.webp',
-    text: 'Comprei a apostila e comecei a fazer essa florzinha no mesmo dia! Em menos de uma semana já vendi mais de 10 peças pelo Instagram. Todo o material é prático, e o suporte foi incrível.',
+    name: 'Jale Demir',
+    image: 'https://image2url.com/r2/default/images/1772813326972-32523687-be15-4f35-bd12-b1cff66dc504.png',
+    text: 'Rehberi aldım ve aynı gün bu küçük çiçeği yapmaya başladım! Bir haftadan kısa bir sürede Instagram üzerinden 10\'dan fazla parça sattım bile. Tüm materyaller pratik ve destek harikaydı.',
     rating: 5
   }
 ];
@@ -54,7 +54,7 @@ export default function Testimonials() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            O que nossas alunas dizem:
+            Öğrencilerimiz ne diyor:
           </h2>
         </div>
 
@@ -81,7 +81,7 @@ export default function Testimonials() {
 
         <div className="mt-8 text-center">
           <div className="inline-block bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg">
-            +3.500 alunas já estão criando suas plantinhas
+            3.500\'den fazla öğrenci şimdiden bitkilerini oluşturuyor
           </div>
         </div>
       </div>

@@ -6,30 +6,30 @@ export default function Footer() {
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h3 className="text-xl font-bold text-gray-900 mb-6">
-            Apostila Digital Amigurumi Plantas & Floresta
+            Amigurumi Bitki & Orman Dijital Rehberi
           </h3>
 
           <div className="flex flex-wrap justify-center gap-6 mb-8 text-sm">
             <div className="flex items-center gap-2">
               <Shield className="w-5 h-5 text-green-600" />
-              <span>Pagamento 100% Seguro</span>
+              <span>%100 Güvenli Ödeme</span>
             </div>
             <div className="flex items-center gap-2">
               <Lock className="w-5 h-5 text-green-600" />
-              <span>Dados Protegidos</span>
+              <span>Verileriniz Koruma Altında</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-green-600 font-bold">✓</span>
-              <span>Garantia de 7 Dias</span>
+              <span>7 Gün Garanti</span>
             </div>
           </div>
 
           <div className="border-t border-gray-200 pt-6">
             <p className="text-sm text-gray-500 mb-2">
-              © 2025 Apostila Amigurumi Plantas & Floresta. Todos os direitos reservados.
+              © 2025 Amigurumi Bitki & Orman Rehberi. Tüm hakları saklıdır.
             </p>
             <p className="text-xs text-gray-400">
-              Este produto é comercializado com garantia através da plataforma segura de pagamentos Mercado Pago.
+              Bu ürün, güvenli ödeme platformu aracılığıyla garanti ile satılmaktadır.
             </p>
           </div>
         </div>

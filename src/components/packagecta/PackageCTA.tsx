@@ -17,11 +17,11 @@ export default function PackageCTA() {
             className="bg-green-600 hover:bg-green-700 text-white px-10 py-5 rounded-full text-xl font-bold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 inline-flex items-center justify-center gap-2"
           >
             <span className="text-2xl">✅</span>
-            QUERO MINHAS PLANTAS AMIGURUMI AGORA!
+            AMİGURUMİ BİTKİLERİMİ ŞİMDİ İSTİYORUM!
           </a>
 
           <p className="text-sm text-gray-500 mt-6">
-            🔒 Pagamento 100% seguro • Acesso imediato • Garantia de 7 dias
+            🔒 %100 güvenli ödeme • Anında erişim • 7 gün garanti
           </p>
         </div>
       </div>

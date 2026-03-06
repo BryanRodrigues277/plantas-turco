@@ -79,7 +79,7 @@ export default function TrackingDebug() {
       <div className="flex items-center justify-between mb-3">
         <h3 className="text-sm font-bold text-gray-900 flex items-center gap-2">
           <span className="inline-block w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
-          Rastreamento de Cliques
+          Tıklama İzleme
         </h3>
         <button
           onClick={() => setIsVisible(false)}
@@ -91,7 +91,7 @@ export default function TrackingDebug() {
 
       <div className="mb-3 p-2 bg-gray-50 rounded border border-gray-200">
         <div className="flex items-center justify-between text-xs">
-          <span className="font-semibold text-gray-700">Status GTM:</span>
+          <span className="font-semibold text-gray-700">GTM Durumu:</span>
           <span
             className={`px-2 py-1 rounded font-semibold ${
               gtmStatus === 'loaded'
@@ -101,7 +101,7 @@ export default function TrackingDebug() {
                 : 'bg-gray-100 text-gray-800'
             }`}
           >
-            {gtmStatus === 'loaded' ? '✓ Ativo' : gtmStatus === 'loading' ? '⏳ Carregando' : '○ Aguardando'}
+            {gtmStatus === 'loaded' ? '✓ Aktif' : gtmStatus === 'loading' ? '⏳ Yükleniyor' : '○ Beklemede'}
           </span>
         </div>
       </div>
@@ -109,7 +109,7 @@ export default function TrackingDebug() {
       <div className="space-y-2 max-h-96 overflow-y-auto">
         {events.length === 0 ? (
           <p className="text-xs text-gray-500 text-center py-4">
-            Nenhum clique registrado ainda
+            Henüz tıklama kaydedilmedi
           </p>
         ) : (
           events.map(event => (
@@ -133,10 +133,10 @@ export default function TrackingDebug() {
               </div>
               <div className="text-gray-700">
                 <div className="truncate">
-                  <strong>Destino:</strong> {event.destination}
+                  <strong>Hedef:</strong> {event.destination}
                 </div>
                 <div>
-                  <strong>Local:</strong> {event.location}
+                  <strong>Konum:</strong> {event.location}
                 </div>
                 <div className="mt-1">
                   <span
@@ -149,10 +149,10 @@ export default function TrackingDebug() {
                     }`}
                   >
                     {event.status === 'success'
-                      ? '✅ Registrado'
+                      ? '✅ Kaydedildi'
                       : event.status === 'error'
-                      ? '❌ Erro'
-                      : '⏳ Processando'}
+                      ? '❌ Hata'
+                      : '⏳ İşleniyor'}
                   </span>
                 </div>
               </div>
